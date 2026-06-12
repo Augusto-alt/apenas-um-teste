@@ -3,7 +3,7 @@ public class Principal {
 
         Laboratorios[] lab = new Laboratorios[5];
         
-        Laboratorios a1 = new Laboratorios("LAB I",38,35);
+        Laboratorios a1 = new Laboratorios("LAB I",30,25);
         Laboratorios a2 = new Laboratorios("LAB II", 32, 32);
         Laboratorios a3 = new Laboratorios("LAB III", 35, 32);
         Laboratorios a4 = new Laboratorios("LAB IV", 30,26);
